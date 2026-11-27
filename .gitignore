@@ -1,0 +1,18 @@
+# Java / Maven
+core/target/
+*.class
+
+# Web
+web/node_modules/
+web/dist/
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
